@@ -25,7 +25,7 @@ app.get('/', async (c) => {
       walletAddress: agent.walletAddress,
       metrics: agent.metrics,
       offerings: agent.offerings.map((offering) => ({
-        name: offering.type,
+        name: offering.name,
         price: offering.price,
         requirementSchema: offering.requirementSchema,
       })),

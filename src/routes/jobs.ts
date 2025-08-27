@@ -38,7 +38,7 @@ app.post('/initiate', async (c) => {
     const discoveredAgent = await acp.discoverAgent(agent);
 
     const targetOffering = discoveredAgent.offerings.find(
-      (o) => o.type === offering
+      (o) => o.name === offering
     );
     if (!targetOffering) {
       return c.json(

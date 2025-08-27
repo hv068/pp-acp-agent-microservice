@@ -74,9 +74,7 @@ export const success = (data: unknown, options: { raw?: boolean } = {}) => {
       meta: {
         phase: label(job.phase),
         deliverable: job.deliverable || null,
-        requirements: job.serviceRequirement
-          ? JSON.parse(job.serviceRequirement)
-          : null,
+        requirements: job.serviceRequirement ?? null,
         price: job.price,
         memos: job.memos.map((memo) => ({
           id: memo.id,
