@@ -13,6 +13,7 @@ import {
   AcpAgentSort,
   AcpGraduationStatus,
   AcpOnlineStatus,
+  BrowsedAcpAgent,
   GenericPayload,
   IAcpClientOptions,
   IAcpJob,
@@ -175,7 +176,7 @@ class AcpClient {
     process.on("SIGTERM", cleanup);
   }
 
-  async browseAgents(keyword: string, options: IAcpBrowseAgentsOptions) {
+  async browseAgents(keyword: string, options: IAcpBrowseAgentsOptions): Promise<BrowsedAcpAgent[]> {
     let { cluster, sort_by, top_k, graduationStatus, onlineStatus } = options;
     top_k = top_k ?? 5;
 

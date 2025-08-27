@@ -2,9 +2,11 @@ import ACP_ABI from "./acpAbi";
 import AcpClient from "./acpClient";
 import AcpContractClient, { AcpJobPhases, MemoType } from "./acpContractClient";
 import AcpJob from "./acpJob";
+import AcpJobOffering from "./acpJobOffering";
 import AcpMemo from "./acpMemo";
 import {
   AcpAgentSort,
+  BrowsedAcpAgent,
   PayloadType,
   FundResponsePayload,
   AcpGraduationStatus,
@@ -40,9 +42,11 @@ export {
   AcpJobPhases,
   MemoType,
   AcpJob,
+  AcpJobOffering,
   AcpMemo,
   ACP_ABI,
   AcpAgentSort,
+  BrowsedAcpAgent,
   PayloadType,
   FundResponsePayload,
   AcpGraduationStatus,
